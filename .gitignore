@@ -1,0 +1,37 @@
+# Virtual environments
+genai_env/
+tf_env/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Model & data files (optional - remove if you want to push these)
+*.h5
+*.pkl
+*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Streamlit cache
+.streamlit/
